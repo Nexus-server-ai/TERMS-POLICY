@@ -1,7 +1,7 @@
 # NEXUS Server AI — Terms of Service
 
-**Effective date:** 12/19/22  
-**Last updated:** 12/19/22
+**Effective date:** 12/19/26  
+**Last updated:** 12/19/26
 
 These Terms of Service (“Terms”) govern your access to and use of **NEXUS Server AI** (“NEXUS”, “the Bot”), including its Discord bot features and related services.
 
