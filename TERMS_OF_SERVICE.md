@@ -1,7 +1,7 @@
 # NEXUS Server AI — Terms of Service
 
-**Effective date:** [Add date]  
-**Last updated:** [Add date]
+**Effective date:** 12/19/22  
+**Last updated:** 12/19/22
 
 These Terms of Service (“Terms”) govern your access to and use of **NEXUS Server AI** (“NEXUS”, “the Bot”), including its Discord bot features and related services.
 
@@ -11,8 +11,8 @@ By using NEXUS, you agree to these Terms. If you do not agree, do not use the Bo
 
 NEXUS is a Discord bot intended to provide server-assistance and automation features. The features available may vary by server and may change over time.
 
-**Service operator:** [Your name or organization]  
-**Contact:** [A monitored contact email or support channel URL]
+**Service operator:** Nexus server ai
+**Contact:** nexusstorage.ns@gmail.com
 
 Replace the placeholders above before publishing these Terms.
 
@@ -79,9 +79,9 @@ These Terms may be updated from time to time. The “Last updated” date will b
 
 ## 12. Governing law and contact
 
-These Terms are subject to the laws of **[Add your jurisdiction]**, without limiting any consumer rights that cannot legally be waived.
+These Terms are subject to the laws of **India**, without limiting any consumer rights that cannot legally be waived.
 
-Questions about these Terms can be sent to: **[Add contact email or support URL]**.
+Questions about these Terms can be sent to: **nexusstorage.ns@gmail.com**.
 
 ---
 
